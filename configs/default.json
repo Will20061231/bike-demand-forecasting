@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "test_days": 60,
+  "cv_splits": 4,
+  "cv_test_days": 30,
+  "cv_gap_hours": 1,
+  "point_model": {
+    "loss": "poisson",
+    "learning_rate": 0.08,
+    "max_iter": 350,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0,
+    "early_stopping": false
+  },
+  "quantile_model": {
+    "learning_rate": 0.06,
+    "max_iter": 350,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 30,
+    "l2_regularization": 2.0,
+    "early_stopping": false
+  },
+  "interval": {
+    "lower_quantile": 0.05,
+    "upper_quantile": 0.95
+  }
+}

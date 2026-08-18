@@ -1,0 +1,145 @@
+{
+  "conformal_calibration": {
+    "calibrated_oof_coverage": 0.900492264416315,
+    "caveat": "Time-series OOF scores are dependent and endpoint models are refit on all development data; the split-conformal finite-sample guarantee does not directly apply. Coverage is empirical.",
+    "finite_sample_quantile_level": 0.900492264416315,
+    "fold_count": 4,
+    "formal_finite_sample_guarantee": false,
+    "later_window_labels_used": false,
+    "method": "development rolling-origin OOF conformal-style empirical calibration",
+    "offset": 10.920785519709682,
+    "raw_oof_coverage": 0.8030942334739803,
+    "sample_count": 2844,
+    "score_definition": "max(lower - y, y - upper, 0)",
+    "target_coverage": 0.8999999999999999
+  },
+  "evaluation_disclosure": {
+    "aggregate_results_informed_project_iteration": true,
+    "interpretation": "time-later iterative evaluation, not a pristine never-observed confirmatory test set",
+    "labels_used_in_model_fit_or_interval_calibration": false
+  },
+  "interval_quantiles": [
+    0.05,
+    0.95
+  ],
+  "primary_metric": "mae",
+  "schema_version": "1.0",
+  "selected_development_cv": {
+    "cv_mae": 29.566367559813624,
+    "cv_mae_std": 2.562957876037239,
+    "cv_r2": 0.9584997824452334,
+    "cv_rmse": 47.229217336396886,
+    "cv_rmsle": 0.22414760654911947,
+    "cv_wape": 0.10315076559841657
+  },
+  "selected_point_model": "histgb_poisson_regularized",
+  "split": {
+    "cv_gap_hours": 1,
+    "cv_splits": 4,
+    "cv_test_days": 30,
+    "cv_validation_rows": [
+      720,
+      720,
+      720,
+      684
+    ],
+    "development_end": "2012-11-01T23:00:00",
+    "development_rows": 15943,
+    "development_start": "2011-01-01T00:00:00",
+    "method": "chronologically later evaluation window excluded from numerical fitting and from the current run's automated candidate selection",
+    "test_days": 60,
+    "test_end": "2012-12-31T23:00:00",
+    "test_rows": 1436,
+    "test_start": "2012-11-02T00:00:00"
+  },
+  "test": {
+    "baseline_observations": {
+      "naive_blend": 1436,
+      "naive_lag1": 1432,
+      "naive_lag168": 1397,
+      "naive_lag24": 1432
+    },
+    "baselines": {
+      "naive_blend": {
+        "mae": 51.17212992439316,
+        "r2": 0.7882710328085405,
+        "rmse": 79.94061879666164,
+        "rmsle": 0.5922833485871789,
+        "wape": 0.27176636268007653
+      },
+      "naive_lag1": {
+        "mae": 65.6054469273743,
+        "r2": 0.6445128866871649,
+        "rmse": 103.56938744995925,
+        "rmsle": 0.6105979933152108,
+        "wape": 0.34748339275939105
+      },
+      "naive_lag168": {
+        "mae": 72.58267716535433,
+        "r2": 0.5291053160790193,
+        "rmse": 118.9044057008017,
+        "rmsle": 0.7612744841432909,
+        "wape": 0.3857109165189474
+      },
+      "naive_lag24": {
+        "mae": 65.89385474860335,
+        "r2": 0.5973149123361228,
+        "rmse": 110.22548625988932,
+        "rmsle": 0.7644100554787422,
+        "wape": 0.3489967637540453
+      }
+    },
+    "common_support": {
+      "baselines": {
+        "naive_blend": {
+          "mae": 50.76035971223021,
+          "r2": 0.794400229441237,
+          "rmse": 78.54626785687913,
+          "rmsle": 0.585182075327634,
+          "wape": 0.2684364109509823
+        },
+        "naive_lag1": {
+          "mae": 65.13237410071943,
+          "r2": 0.6478003028577197,
+          "rmse": 102.80369643159725,
+          "rmsle": 0.606273371324957,
+          "wape": 0.344440048089361
+        },
+        "naive_lag168": {
+          "mae": 72.92086330935251,
+          "r2": 0.5264765925506532,
+          "rmse": 119.20239121738476,
+          "rmsle": 0.7604778121296949,
+          "wape": 0.38562797705102647
+        },
+        "naive_lag24": {
+          "mae": 64.7431654676259,
+          "r2": 0.610382036645634,
+          "rmse": 108.12689387870213,
+          "rmsle": 0.7579229509429517,
+          "wape": 0.3423817930026936
+        }
+      },
+      "observations": 1390,
+      "point": {
+        "mae": 23.26296246964658,
+        "r2": 0.9570172228880973,
+        "rmse": 35.9138097198738,
+        "rmsle": 0.28153612311574805,
+        "wape": 0.12302170805804488
+      }
+    },
+    "interval": {
+      "coverage": 0.8955431754874652,
+      "mean_width": 115.25910986680917,
+      "median_width": 97.2879776003257
+    },
+    "point": {
+      "mae": 23.486922995367863,
+      "r2": 0.9550662903598311,
+      "rmse": 36.826759315669136,
+      "rmsle": 0.28602869631853217,
+      "wape": 0.12473500013442848
+    }
+  }
+}

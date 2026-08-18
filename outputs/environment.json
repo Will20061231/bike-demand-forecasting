@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "joblib": "1.5.3",
+    "matplotlib": "3.11.0",
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.0"
+  },
+  "package_version": "1.0.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_executable": "D:\\Codex\\机器学习\\bike-demand-forecasting\\.venv\\Scripts\\python.exe",
+  "python_implementation": "CPython",
+  "python_version": "3.13.14",
+  "sklearn_version": "1.9.0"
+}

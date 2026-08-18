@@ -1,0 +1,103 @@
+{
+  "algorithm": "sha256",
+  "combined_sha256": "c81236ed8ed023d556bb64524c935a93d516d5d677b2c3f4c63217fb2a0f7c7a",
+  "file_count": 24,
+  "files": [
+    {
+      "path": "configs/default.json",
+      "sha256": "3d6a8db3ed6fb4599a677a88578af411d876323d4e5fc70ca55752eb8c3e3fb3"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "427804599733f023030c6a8abdb9345f22907e0dc9cecf1cdf8e3277f0f57bb6"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1b80d6e228b71941d347eff0362897e22822560687a3e2605d748d43795752ae"
+    },
+    {
+      "path": "src/bike_forecast/__init__.py",
+      "sha256": "b0c9aaefdc5141ee52646f27c9302e25d1654d39ed90cc0df2f65d5b1a6a7ddb"
+    },
+    {
+      "path": "src/bike_forecast/__main__.py",
+      "sha256": "1cc9c687cb44684f94d5f51d9d9193ec8b3cbbc2fe3a433d06b1bf55cc348a7f"
+    },
+    {
+      "path": "src/bike_forecast/analysis.py",
+      "sha256": "46b0c541aa53aaebfc5371d7c909cec5e99433f216ef2a9cdaf9062b4078585a"
+    },
+    {
+      "path": "src/bike_forecast/api.py",
+      "sha256": "199b06fbca347bbad708a17c81098b4e0dbbe604cd593cda666d177cff32c4ae"
+    },
+    {
+      "path": "src/bike_forecast/cli.py",
+      "sha256": "c3d1e660379c89e33da6dec1c4b6b6985dc1ed13dd79e5f825ec317484ea7512"
+    },
+    {
+      "path": "src/bike_forecast/data.py",
+      "sha256": "49994b692ef54cb1ed17852b99f7c86f525c6d1b675a6c91caab29403eb0b3dd"
+    },
+    {
+      "path": "src/bike_forecast/features.py",
+      "sha256": "0babbfa3edf07a6187084aeaaecd009b6e0a319921eb44af69534ddfb34f6a45"
+    },
+    {
+      "path": "src/bike_forecast/inference.py",
+      "sha256": "ddecc0b3c7d08d3902139f1a752c66d76d1c53957afa904dd13221f81bc5706b"
+    },
+    {
+      "path": "src/bike_forecast/metrics.py",
+      "sha256": "8c488275783c214a5a01a06c65cccbcb99b8ae6328733f9ab07c37f626eff387"
+    },
+    {
+      "path": "src/bike_forecast/models.py",
+      "sha256": "12615bedb09670e5e12413ce1fb20c78bb19c705261e692acb2425513d7dab9d"
+    },
+    {
+      "path": "src/bike_forecast/plots.py",
+      "sha256": "7ae993315eb39770464dadec20da6c325b85348bd892de26e7200e46439655fa"
+    },
+    {
+      "path": "src/bike_forecast/train.py",
+      "sha256": "6994fe960beb9cb58b4c1d4ff03de749b688e7c022b8dc91a4caaef3065511ab"
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "sha256": "e39dfd6c3cd06bf4a43094cdfdaf2eaa9d0020a3ad4280b1d3bf176a0e30c5f5"
+    },
+    {
+      "path": "tests/test_api.py",
+      "sha256": "25db377ba68e34ce4bff73775cd7ce18ab12f449ab32a06640a0b9a032e58769"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "sha256": "f95bce7ed54f1ee52287a15f6aaa7ca8fce5664b607f6ed9311a47e29c9daebe"
+    },
+    {
+      "path": "tests/test_data.py",
+      "sha256": "131ba2c28174c5a3c2dea579a7b36a76d389efa20f0bd5371f36042a1b340774"
+    },
+    {
+      "path": "tests/test_features.py",
+      "sha256": "fb37b9cf8d28615f89fe0abece88c519cfd369b4865e9616bdf44760b0f1cdb2"
+    },
+    {
+      "path": "tests/test_inference.py",
+      "sha256": "8a0a3ecd3abff47dfe0821198733c169c45a4262845868242f5fe1894f3e305c"
+    },
+    {
+      "path": "tests/test_metrics.py",
+      "sha256": "0ba28b72b572d0c05c80dae415ac6e9fe8542f8658548ed572ca5d26ef66fa5b"
+    },
+    {
+      "path": "tests/test_models.py",
+      "sha256": "0d6e3e9e8a48c6854ecba1619c610336a40a17c4c04357d255f114b94e4441a9"
+    },
+    {
+      "path": "tests/test_train.py",
+      "sha256": "d5a738a9d03e43f653f2178e1d2e58243beb0410a79ebf52429b7423ed80bcb1"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "ablation": {
+    "full": {
+      "affected_feature_count": 0,
+      "description": "All frozen artifact features (development-only refit)",
+      "feature_count": 32,
+      "mae": 23.486922995367863,
+      "mae_degradation_pct_vs_full": 0.0,
+      "r2": 0.9550662903598311,
+      "r2_degradation_pct_vs_full": 0.0,
+      "removed_features": "",
+      "rmse": 36.826759315669136,
+      "rmse_degradation_pct_vs_full": 0.0,
+      "rmsle": 0.28602869631853217,
+      "rmsle_degradation_pct_vs_full": 0.0,
+      "scenario": "full",
+      "wape": 0.12473500013442848,
+      "wape_degradation_pct_vs_full": 0.0
+    },
+    "largest_mae_degradation": {
+      "mae": 37.04385816718112,
+      "mae_degradation_pct_vs_full": 57.72120585777449,
+      "scenario": "no_history"
+    },
+    "note": "no_history and calendar_weather_only are intentionally equivalent under the frozen feature contract and act as a consistency check",
+    "scenario_count": 5
+  },
+  "analysis_type": "frozen_post_selection_diagnostics",
+  "artifact": {
+    "artifact_version": "1.0.0",
+    "feature_count": 32,
+    "path": "D:\\Codex\\机器学习\\bike-demand-forecasting\\artifacts\\bike_demand_forecast.joblib",
+    "schema_version": "1.0",
+    "selected_point_model": "histgb_poisson_regularized"
+  },
+  "error_slices": {
+    "bias_definition": "mean(prediction - actual); positive is over-prediction",
+    "row_count": 31,
+    "worst_mae_slice_by_dimension": {
+      "hour": {
+        "bias": -14.618150819781652,
+        "count": 60,
+        "mae": 59.5808596257486,
+        "rmse": 73.31441678239091,
+        "slice_dimension": "hour",
+        "slice_value": "17",
+        "wape": 0.13882918747747247
+      },
+      "month": {
+        "bias": -5.548762855252424,
+        "count": 694,
+        "mae": 26.79645502497331,
+        "rmse": 41.48313556270907,
+        "slice_dimension": "month",
+        "slice_value": "11",
+        "wape": 0.12678615598338863
+      },
+      "weathersit": {
+        "bias": -4.964279526449229,
+        "count": 814,
+        "mae": 23.927288056441625,
+        "rmse": 36.900078715452636,
+        "slice_dimension": "weathersit",
+        "slice_value": "1",
+        "wape": 0.11530813551481836
+      },
+      "workingday": {
+        "bias": 1.07550609348529,
+        "count": 503,
+        "mae": 23.833482571894038,
+        "rmse": 36.12816992002436,
+        "slice_dimension": "workingday",
+        "slice_value": "0",
+        "wape": 0.14532082833702287
+      }
+    }
+  },
+  "feature_reconstruction_audit": {
+    "excluded_rows": 165,
+    "feature_columns": [
+      "year",
+      "month",
+      "day",
+      "hour",
+      "day_of_week",
+      "day_of_year",
+      "is_weekend",
+      "hour_sin",
+      "hour_cos",
+      "weekday_sin",
+      "weekday_cos",
+      "year_sin",
+      "year_cos",
+      "season",
+      "holiday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "cnt_lag_1",
+      "cnt_lag_2",
+      "cnt_lag_3",
+      "cnt_lag_24",
+      "cnt_lag_48",
+      "cnt_lag_72",
+      "cnt_lag_168",
+      "cnt_rolling_mean_24",
+      "cnt_rolling_std_24",
+      "cnt_rolling_mean_168",
+      "cnt_rolling_std_168"
+    ],
+    "feature_count": 32,
+    "feature_table_rows": 17544,
+    "missing_predictors_retained": true,
+    "modeling_rows": 17379,
+    "modeling_timestamp_end": "2012-12-31T23:00:00",
+    "modeling_timestamp_start": "2011-01-01T00:00:00",
+    "rows_missing_any_feature": 984,
+    "rows_missing_target": 165,
+    "rows_nonfinite_feature": 0,
+    "rows_nonfinite_target": 0
+  },
+  "generated_at_utc": "2026-08-02T17:21:22.338792+00:00",
+  "guardrails": {
+    "ablation_training_partition": "development only",
+    "aggregate_results_informed_project_iteration": true,
+    "interpretation": "time-later iterative evaluation, not a pristine never-observed confirmatory test set",
+    "later_window_days": 60,
+    "later_window_labels_use": "diagnostic metrics and error slices only",
+    "main_artifact_modified": false,
+    "model_selection_or_hyperparameter_tuning_performed": false,
+    "robustness_retraining_performed": false
+  },
+  "paths": {
+    "ablation_results": "outputs/ablation_results.csv",
+    "analysis_summary": "outputs/analysis_summary.json",
+    "error_slices": "outputs/error_slices.csv",
+    "figure": "outputs/figures/ablation_robustness.png",
+    "robustness_results": "outputs/robustness_results.csv"
+  },
+  "robustness": {
+    "largest_mae_degradation": {
+      "mae": 169.90908221993868,
+      "mae_degradation_pct_vs_full": 623.4199313952214,
+      "scenario": "all_history_nan"
+    },
+    "scenario_count": 5,
+    "unperturbed": {
+      "affected_feature_count": 0,
+      "columns_set_to_nan": "",
+      "description": "Frozen artifact model on the original later-window features",
+      "feature_count": 32,
+      "mae": 23.486922995367863,
+      "mae_degradation_pct_vs_full": 0.0,
+      "r2": 0.9550662903598311,
+      "r2_degradation_pct_vs_full": 0.0,
+      "rmse": 36.826759315669136,
+      "rmse_degradation_pct_vs_full": 0.0,
+      "rmsle": 0.28602869631853217,
+      "rmsle_degradation_pct_vs_full": 0.0,
+      "scenario": "unperturbed",
+      "wape": 0.12473500013442848,
+      "wape_degradation_pct_vs_full": 0.0
+    }
+  },
+  "schema_version": "1.0",
+  "split": {
+    "development_end": "2012-11-01T23:00:00",
+    "development_rows": 15943,
+    "development_start": "2011-01-01T00:00:00",
+    "matches_artifact_metadata": true,
+    "test_days": 60,
+    "test_end": "2012-12-31T23:00:00",
+    "test_rows": 1436,
+    "test_start": "2012-11-02T00:00:00"
+  },
+  "status": "success"
+}

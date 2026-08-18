@@ -1,0 +1,32 @@
+{
+  "artifact_path": "artifacts/bike_demand_forecast.joblib",
+  "artifact_sha256": "6a77c70732e7a102b5040ae957898a85e86fd4563b8766dd09a5264a5c2d7178",
+  "audit_path": "outputs/data_audit.json",
+  "config_path": "outputs/config.json",
+  "environment_path": "outputs/environment.json",
+  "figure_paths": {
+    "feature_importance": "outputs/figures/permutation_importance.png",
+    "forecast": "outputs/figures/test_forecast.png",
+    "hourly_mae": "outputs/figures/hourly_mae.png",
+    "interval_coverage": "outputs/figures/interval_coverage.png",
+    "residuals": "outputs/figures/residual_diagnostics.png"
+  },
+  "metrics_path": "outputs/metrics.json",
+  "primary_test_mae": 23.486922995367863,
+  "quick": false,
+  "schema_version": "1.0",
+  "selected_point_model": "histgb_poisson_regularized",
+  "source_manifest_path": "outputs/source_manifest.json",
+  "source_manifest_sha256": "c81236ed8ed023d556bb64524c935a93d516d5d677b2c3f4c63217fb2a0f7c7a",
+  "status": "success",
+  "table_paths": {
+    "conformal_calibration": "outputs/conformal_calibration.csv",
+    "cv_results": "outputs/cv_results.csv",
+    "feature_importance": "outputs/feature_importance.csv",
+    "hourly_mae": "outputs/hourly_mae.csv",
+    "interval_coverage": "outputs/interval_coverage_by_hour.csv",
+    "leaderboard": "outputs/leaderboard.csv",
+    "predictions": "outputs/test_predictions.csv"
+  },
+  "trained_at_utc": "2026-08-02T17:21:06.892513+00:00"
+}
